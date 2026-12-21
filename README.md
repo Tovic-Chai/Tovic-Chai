@@ -15,6 +15,5 @@ The papers are written in Korean. Each repository carries an English summary of 
 ### Also
 
 - In progress: a continual-learning agent with swappable recurrent cores whose whole state lives in one SQLite file, so that a run can be stopped, resumed or forked.
-- Crowd-forecasting web app for Gyeongju tourist sites ([live app](https://tovic-chai.github.io/gyeongju-crowd/), in Korean). Top Prize, WISIAN AI ON! contest, Dongguk University, 2026.
 
 I work with LLM coding agents, in my research code as well, and design the tests, harnesses and review gates that keep their output checkable.
