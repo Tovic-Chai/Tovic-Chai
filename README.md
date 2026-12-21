@@ -1,6 +1,6 @@
 ## Jeongho Chai
 
-Second-year computer engineering undergraduate at Dongguk University, South Korea, and undergraduate research assistant in Prof. SoHyun Park's group. I work on complex-valued neural networks and on agents that keep learning after training, and on locating emotion-like internal states inside such networks.
+computer engineering undergraduate at Dongguk University, South Korea, and undergraduate research assistant in Prof. SoHyun Park's group. I work on complex-valued neural networks and on agents that keep learning after training, and on locating emotion-like internal states inside such networks.
 
 Contact: DGUchai0922@dongguk.ac.kr
 
