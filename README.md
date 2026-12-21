@@ -16,4 +16,3 @@ The papers are written in Korean. Each repository carries an English summary of 
 
 - In progress: a continual-learning agent with swappable recurrent cores whose whole state lives in one SQLite file, so that a run can be stopped, resumed or forked.
 
-I work with LLM coding agents, in my research code as well, and design the tests, harnesses and review gates that keep their output checkable.
